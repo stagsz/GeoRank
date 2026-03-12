@@ -7,4 +7,3 @@
 - All generated reports are gitignored (see root `.gitignore`)
 - JSON output must be valid, parseable JSON — test with `python -m json.tool`
 - PDF generation uses ReportLab with navy (#1B2A4A) / blue (#2E86AB) / coral (#E8505B) palette
-- When saving to Obsidian vault, use `C:/Users/staff/ObsidianVaults/WET knowledgebase/6-Projects/`

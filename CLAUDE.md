@@ -70,17 +70,9 @@ GeoRank/
 └── requirements.txt   Python deps: bs4, requests, lxml, playwright, reportlab
 ```
 
-## Scoring Weights
+## Key Rules
 
-Composite GEO Score = Citability (25%) + Brand Authority (20%) + Content E-E-A-T (20%) + Technical (15%) + Schema (10%) + Platform (10%)
-
-Score ranges: 80-100 Excellent, 60-79 Good, 40-59 Needs Work, 0-39 Critical
-
-## Conventions
-
-- Scripts output JSON to stdout, logs/errors to stderr
-- All scores are 0-100
-- Respect robots.txt; rate limit 1s between same-domain requests; 30s timeout
-- `.gitignore` excludes generated reports (`GEO-*.md`, `*.pdf`, `audit-data*.json`)
-- When adding a new skill: update `geo/SKILL.md` quick reference table and `install.sh`
-- When adding a new agent: update `geo/SKILL.md` subagent list and `install.sh`
+- Scoring weights and ranges: see `.claude/rules/scoring.md`
+- Script conventions (JSON stdout, rate limits, parsing): see `.claude/rules/scripts.md`
+- Skill/agent authoring checklist: see `.claude/rules/skills-and-agents.md`
+- Output file naming and paths: see `.claude/rules/output-artifacts.md`

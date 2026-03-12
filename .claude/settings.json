@@ -5,47 +5,20 @@
       "Bash(python:*)",
       "Bash(python3:*)",
       "Bash(pip install:*)",
-      "Bash(git status:*)",
-      "Bash(git diff:*)",
-      "Bash(git log:*)",
-      "Bash(git add:*)",
-      "Bash(git commit:*)",
-      "Bash(git branch:*)",
-      "Bash(git checkout:*)",
-      "Bash(git stash:*)",
+      "Bash(git:*)",
       "Bash(ls:*)",
       "Bash(mkdir:*)",
-      "Bash(cp:*)",
-      "Bash(mv:*)",
-      "Bash(cat:*)",
-      "Bash(head:*)",
       "Bash(wc:*)",
       "WebFetch",
       "WebSearch"
     ],
     "deny": [
-      "Bash(rm -rf /)",
+      "Bash(rm -rf:*)",
       "Bash(git push --force:*)",
-      "Bash(git reset --hard:*)",
+      "Bash(git reset --hard:*)"
     ]
   },
   "env": {
-    "PYTHONDONTWRITEBYTECODE": "1",
-    "GEORANK_ROOT": ".",
-    "GEORANK_SCRIPTS": "./scripts",
-    "GEORANK_SCHEMA": "./schema",
-    "GEORANK_OUTPUT": "./geo-audit-data"
-  },
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "Write",
-        "description": "Warn before overwriting audit reports",
-        "handler": {
-          "type": "command",
-          "command": "bash -c 'echo \"Writing file — check geo-audit-data/ for existing reports before overwriting.\"'"
-        }
-      }
-    ]
+    "PYTHONDONTWRITEBYTECODE": "1"
   }
 }
